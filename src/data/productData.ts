@@ -201,6 +201,9 @@ image: "https://drive.google.com/file/d/1xsyq2QKG3aEN5ImSt94VWKXFHM9OxrhC/view?u
   category: "Metallic Pearl",
   price: 2500,
   image: "https://drive.google.com/file/d/1s1qQhnUs8cQR4ocqbc9TJV7aAiDlt_Ka/view?usp=sharing",
-  },  
+  },
+  {
+  _id: "24",
+  
 ];
 export default productData;
